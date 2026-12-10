@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/eudyptula-minor> a eco:WaterbirdSpecimen ;
+    dct:title "Little Penguin" ;
+    dwc:scientificName "Eudyptula minor" ;
+    dwc:vernacularName "Little penguin" ;
+    dwc:order "Sphenisciformes" ;
+    dwc:family "Spheniscidae" ;
+    eco:bodyPlan "penguin" ;
+    eco:bodyLengthM "0.33"^^xsd:decimal ;
+    eco:spanM "0.528"^^xsd:decimal ;
+    eco:adultMassKg "1.2"^^xsd:decimal ;
+    eco:groundContact "toe_or_web_y_0" ;
+    eco:buoyancySpecificGravity "0.97"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eudyptula-minor#socket_foot_plant> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eudyptula-minor#socket_bill_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eudyptula-minor#socket_jetty_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eudyptula-minor#socket_gaze> .

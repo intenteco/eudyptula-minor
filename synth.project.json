@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "eudyptula-minor",
+  "domain": "biosphere",
+  "work_packet": "TW-21",
+  "entity_iri": "https://ecopunk.org/entity/taxa/eudyptula-minor",
+  "entry_source": "source/eudyptula-minor.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
