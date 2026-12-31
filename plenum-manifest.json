@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/eudyptula-minor",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/eudyptula-minor",
   "slug": "eudyptula-minor",
   "title": "Little Penguin",
   "source_repo": "eco-intent",

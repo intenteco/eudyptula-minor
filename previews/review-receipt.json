@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 213376,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eudyptula-minor\\dist\\eudyptula-minor.10d",
+    "path": "\\/?/<workspace>/eco-intent/eudyptula-minor/dist/eudyptula-minor.10d",
     "sha256": "94de89fe1eee95ac588d3eb79f0237ab2b55c02732dc8e0bc65a088030dac148"
   },
   "textures": {
